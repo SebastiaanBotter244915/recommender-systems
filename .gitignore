@@ -1,0 +1,22 @@
+# Course material and large data, kept locally only
+/learning_material/
+/book/
+/practice/practice_notebooks_data/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+
+# Editors
+.vscode/
+.idea/
