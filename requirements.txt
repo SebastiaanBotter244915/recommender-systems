@@ -1,0 +1,20 @@
+# Python environment for the recommender-systems elective
+
+# Data handling and maths
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+
+# Recommender and machine-learning libraries
+scikit-learn==1.10.0      # TF-IDF, cosine similarity, nearest neighbours, ranking model
+scikit-surprise==1.1.5    # SVD in the collaborative-filtering notebook
+torch==2.15.0             # comparison model from a paper (e.g. NCF, SASRec, two-tower)
+
+# Plots
+matplotlib==3.11.2
+
+# Notebooks and demo
+jupyter==1.1.1
+ipykernel==7.4.0
+ipywidgets==8.1.9         # demo inside a notebook
+streamlit==1.68.0         # demo as a small web app
