@@ -1,0 +1,501 @@
+user_id,gender,age,country,preferred_categories,activity_level
+u_00000,Female,34,China,Lifestyle|Technology|Comedy|News,high
+u_00001,Male,70,Congo - Kinshasa,Sports|Entertainment|Travel|Lifestyle,medium
+u_00002,Male,83,Lesotho,Travel|Technology|Comedy|Music,low
+u_00003,Male,18,Philippines,Cooking|Education,low
+u_00004,Female,67,United Kingdom,Sports|Education|Entertainment,medium
+u_00005,Male,19,Belize,Sports|Comedy,medium
+u_00006,Male,46,Svalbard & Jan Mayen,Lifestyle|Entertainment,low
+u_00007,Female,77,United Kingdom,Sports|Travel|Education|Comedy,low
+u_00008,Female,24,Belgium,News|Education|Cooking|Comedy,high
+u_00009,Female,57,Israel,Music|Cooking|Education|Comedy,low
+u_00010,Female,65,Niue,Technology|Dance|Music,low
+u_00011,Male,63,Montserrat,Cooking|Lifestyle,low
+u_00012,Male,71,Venezuela,Travel|Lifestyle|News|Entertainment,medium
+u_00013,Female,16,Kosovo,Entertainment|Comedy|Education,medium
+u_00014,Male,70,Libya,Education|Sports,low
+u_00015,Female,27,Vatican City,Cooking|Music|Entertainment|Lifestyle,medium
+u_00016,Male,56,American Samoa,News|Comedy,medium
+u_00017,Female,57,Western Sahara,Technology|Cooking|News|Travel,low
+u_00018,Female,80,Bahamas,Cooking|Travel|Entertainment|Technology,medium
+u_00019,Female,74,Cook Islands,Music|Cooking,low
+u_00020,Female,19,Germany,Travel|News|Entertainment|Education,medium
+u_00021,Male,39,Montenegro,Travel|Dance|Technology|Comedy,medium
+u_00022,Female,35,Turks & Caicos Islands,Dance|Entertainment,high
+u_00023,Female,69,Mayotte,Lifestyle|Education|Music|Comedy,medium
+u_00024,Female,60,Egypt,Cooking|Entertainment|Music,low
+u_00025,Female,71,Panama,Dance|Travel|Lifestyle,medium
+u_00026,Female,39,Montserrat,Cooking|Comedy|News,low
+u_00027,Male,19,Guinea,Entertainment|Education|Comedy,high
+u_00028,Female,23,Azerbaijan,Entertainment|Comedy|Travel,low
+u_00029,Male,68,Laos,Music|News|Entertainment,low
+u_00030,Female,73,Syria,Education|Music|Cooking,medium
+u_00031,Male,29,Israel,Technology|News|Comedy,medium
+u_00032,Female,41,Guinea-Bissau,Entertainment|News,medium
+u_00033,Male,31,Mongolia,Education|Travel|Sports|Lifestyle,low
+u_00034,Male,68,Martinique,Lifestyle|Music|Dance|Technology,low
+u_00035,Female,50,Syria,Technology|Dance|News,high
+u_00036,Male,18,Turkmenistan,Dance|Lifestyle|Sports|Technology,low
+u_00037,Male,42,Colombia,Comedy|Sports,medium
+u_00038,Male,32,St. Pierre & Miquelon,Sports|Entertainment|Music,medium
+u_00039,Male,66,Bahrain,Sports|Lifestyle,low
+u_00040,Female,48,Cocos,Sports|Entertainment,high
+u_00041,Female,89,Albania,Comedy|Technology|Entertainment|Dance,medium
+u_00042,Male,22,Morocco,Cooking|Travel,low
+u_00043,Male,85,Belgium,Technology|Sports|Lifestyle,low
+u_00044,Female,71,Monaco,Technology|Comedy,medium
+u_00045,Male,38,Congo - Brazzaville,News|Lifestyle|Dance|Comedy,low
+u_00046,Female,63,Palestinian Territories,Cooking|News,low
+u_00047,Male,73,Finland,Cooking|Dance,medium
+u_00048,Male,82,Isle of Man,Music|Education|News|Cooking,medium
+u_00049,Male,59,Turkmenistan,Education|Music|Entertainment,medium
+u_00050,Female,25,Greenland,Education|Technology,low
+u_00051,Female,86,Jamaica,Lifestyle|News|Cooking,medium
+u_00052,Male,66,Curaçao,Technology|Education|Dance,medium
+u_00053,Male,33,Romania,Sports|Dance,low
+u_00054,Female,86,São Tomé & Príncipe,Sports|Entertainment|Cooking|Travel,low
+u_00055,Male,75,Kyrgyzstan,Lifestyle|Music|Entertainment|Travel,low
+u_00056,Male,85,Burundi,Technology|News|Comedy,low
+u_00057,Male,55,Botswana,Lifestyle|Entertainment|News,high
+u_00058,Female,16,Malawi,Entertainment|Cooking,medium
+u_00059,Male,86,Bhutan,Comedy|Dance|Music,low
+u_00060,Male,67,Kuwait,Technology|Education|News|Comedy,low
+u_00061,Male,40,Ghana,Dance|Music|Comedy,low
+u_00062,Female,29,Ukraine,Travel|Lifestyle|Sports|Technology,low
+u_00063,Male,14,British Virgin Islands,News|Education|Sports|Lifestyle,medium
+u_00064,Male,75,Thailand,Sports|Cooking,low
+u_00065,Female,80,French Guiana,Technology|Music|Cooking|Sports,low
+u_00066,Male,23,Burkina Faso,Travel|Comedy|Technology,low
+u_00067,Male,43,French Southern Territories,News|Sports|Education,medium
+u_00068,Female,22,Vanuatu,Education|Sports|Cooking,low
+u_00069,Male,80,Myanmar,Comedy|Education|Cooking,low
+u_00070,Female,13,Åland Islands,Music|Education|Dance,low
+u_00071,Male,23,Colombia,Entertainment|Travel|Technology,low
+u_00072,Male,59,Cuba,Education|Comedy|Music,medium
+u_00073,Male,46,Marshall Islands,Entertainment|Travel|Technology,high
+u_00074,Male,35,Israel,Education|Music|Technology|Sports,medium
+u_00075,Female,59,Tristan da Cunha,News|Cooking|Dance|Education,medium
+u_00076,Female,43,Libya,Music|Education,medium
+u_00077,Other,65,Cayman Islands,Travel|Music|Cooking|Education,low
+u_00078,Female,42,Cook Islands,News|Entertainment|Music|Cooking,high
+u_00079,Male,79,Kosovo,Entertainment|Lifestyle|Technology|Comedy,low
+u_00080,Female,13,Romania,Technology|Travel|Comedy,low
+u_00081,Male,54,Portugal,Comedy|Lifestyle,medium
+u_00082,Male,42,Antarctica,Technology|Entertainment|News|Lifestyle,low
+u_00083,Female,77,Jamaica,Education|Comedy|Travel,low
+u_00084,Female,64,British Indian Ocean Territory,Dance|Entertainment|Lifestyle|Comedy,high
+u_00085,Male,64,Australia,Education|Music|Travel|Entertainment,low
+u_00086,Male,31,Azerbaijan,Travel|Lifestyle|Cooking,low
+u_00087,Female,33,Guyana,Music|Education|Technology,low
+u_00088,Female,43,Macau SAR China,Cooking|Lifestyle|News,low
+u_00089,Female,65,Gibraltar,Music|Sports|Cooking,high
+u_00090,Female,78,Cambodia,News|Technology|Comedy,low
+u_00091,Female,14,Venezuela,Cooking|Lifestyle|Music,low
+u_00092,Female,67,Guyana,Travel|Lifestyle,medium
+u_00093,Other,14,Jamaica,Entertainment|Education|Cooking|Technology,low
+u_00094,Male,21,Morocco,Lifestyle|Cooking|Music|Travel,medium
+u_00095,Female,40,Belarus,Technology|Sports,low
+u_00096,Female,67,Greece,Entertainment|Travel|Sports|Music,high
+u_00097,Male,36,Dominica,Music|Technology,medium
+u_00098,Male,90,Cape Verde,Dance|Technology|Travel,medium
+u_00099,Female,18,Anguilla,Entertainment|Comedy,low
+u_00100,Male,76,Malta,News|Technology|Sports,medium
+u_00101,Female,26,Mongolia,Technology|News,low
+u_00102,Female,45,Canada,Education|Sports|Dance,low
+u_00103,Female,55,Moldova,Entertainment|Dance|Travel,high
+u_00104,Female,78,Caribbean Netherlands,News|Comedy|Entertainment,high
+u_00105,Female,32,Guernsey,Lifestyle|News|Music,medium
+u_00106,Male,64,French Guiana,Technology|Education|News|Sports,low
+u_00107,Female,36,Åland Islands,Music|Education|Cooking,low
+u_00108,Female,22,Barbados,Sports|Comedy|News|Lifestyle,high
+u_00109,Female,85,Luxembourg,Sports|Technology|Lifestyle|Comedy,low
+u_00110,Male,64,Monaco,Sports|News,medium
+u_00111,Male,55,Mayotte,Education|Technology|Travel|Lifestyle,medium
+u_00112,Male,22,Montenegro,Travel|Education|Entertainment|News,low
+u_00113,Female,40,Ireland,Lifestyle|Comedy|Sports|News,low
+u_00114,Female,24,Turks & Caicos Islands,Technology|Travel|Comedy|Entertainment,medium
+u_00115,Male,49,Uruguay,Cooking|Music,high
+u_00116,Female,60,Switzerland,Music|Lifestyle|Travel|Sports,low
+u_00117,Male,82,Somalia,Music|Education|News|Travel,medium
+u_00118,Male,72,Grenada,Music|Dance|Education,medium
+u_00119,Female,20,Norfolk Island,News|Music|Entertainment,high
+u_00120,Male,76,Bosnia & Herzegovina,Entertainment|Music|Sports|Education,low
+u_00121,Female,61,Uganda,Education|Sports,low
+u_00122,Female,19,Ghana,Cooking|Dance|Sports,low
+u_00123,Male,80,St. Martin,Lifestyle|Dance|Comedy,low
+u_00124,Female,82,Brunei,Comedy|Technology|Sports|Entertainment,low
+u_00125,Female,35,Micronesia,Entertainment|Comedy|Sports|Technology,low
+u_00126,Female,39,Moldova,Music|Lifestyle|Technology,low
+u_00127,Female,60,Aruba,News|Sports,high
+u_00128,Male,39,Philippines,Lifestyle|News|Education|Technology,medium
+u_00129,Male,31,El Salvador,Travel|News|Education|Music,medium
+u_00130,Female,43,Panama,Travel|Sports|Dance,low
+u_00131,Male,46,Sierra Leone,Music|Cooking|Comedy,medium
+u_00132,Female,74,Russia,Cooking|Travel|Education,medium
+u_00133,Female,23,Libya,News|Travel|Lifestyle|Entertainment,high
+u_00134,Female,76,Burundi,Travel|Entertainment|Technology|Music,high
+u_00135,Male,26,Mexico,Entertainment|Technology,low
+u_00136,Male,64,Jersey,Cooking|Entertainment|Comedy|Sports,low
+u_00137,Female,39,Syria,News|Travel|Dance|Education,medium
+u_00138,Male,55,Tristan da Cunha,Cooking|News,high
+u_00139,Male,18,Mayotte,Music|Dance|Education,medium
+u_00140,Female,71,Nauru,Technology|Cooking|Music|Education,medium
+u_00141,Female,61,Portugal,Sports|Music|News,high
+u_00142,Male,33,Barbados,Technology|Dance,low
+u_00143,Male,69,Gabon,Comedy|Education,low
+u_00144,Male,71,Benin,Travel|Cooking|News,high
+u_00145,Female,24,Libya,Lifestyle|Cooking|Education|Music,medium
+u_00146,Male,49,Benin,Travel|Comedy,low
+u_00147,Female,83,Senegal,News|Dance,medium
+u_00148,Female,62,Eritrea,Lifestyle|News|Dance,medium
+u_00149,Male,74,Venezuela,Entertainment|Sports|Technology|Education,low
+u_00150,Female,49,Dominica,News|Lifestyle|Travel,low
+u_00151,Female,39,Albania,Music|Dance|News,low
+u_00152,Female,32,Jamaica,Comedy|Sports|Technology,low
+u_00153,Female,80,Uzbekistan,News|Education,medium
+u_00154,Male,31,Jordan,Entertainment|Travel,low
+u_00155,Female,66,Libya,Cooking|Lifestyle|Music|News,medium
+u_00156,Male,33,Australia,Sports|Education,low
+u_00157,Male,47,Guyana,Technology|Dance|Lifestyle|Travel,low
+u_00158,Male,84,Ethiopia,Lifestyle|Sports|Music,low
+u_00159,Female,35,Lesotho,Comedy|Cooking,low
+u_00160,Male,28,Tajikistan,Cooking|Technology|Comedy|Lifestyle,low
+u_00161,Female,14,Luxembourg,Lifestyle|Technology|Sports,low
+u_00162,Male,53,Netherlands,Technology|Entertainment|Music,low
+u_00163,Male,77,United Kingdom,News|Technology,low
+u_00164,Male,90,Mexico,Sports|News|Dance,low
+u_00165,Male,41,Benin,Technology|Dance|Sports|Travel,medium
+u_00166,Female,74,Kiribati,Cooking|Entertainment|Comedy|Education,low
+u_00167,Female,48,Jordan,News|Education|Comedy,medium
+u_00168,Male,83,Slovakia,Cooking|Education,medium
+u_00169,Male,84,Cayman Islands,Entertainment|Music|Lifestyle,high
+u_00170,Male,59,Malawi,News|Music|Sports|Lifestyle,low
+u_00171,Male,71,Cyprus,Sports|Lifestyle,low
+u_00172,Female,61,Canary Islands,News|Music,medium
+u_00173,Male,54,Pakistan,Education|Comedy|Cooking,medium
+u_00174,Male,35,U.S. Virgin Islands,Technology|Comedy|Education,medium
+u_00175,Male,80,Gabon,Sports|Entertainment|News|Music,low
+u_00176,Female,68,Bulgaria,News|Comedy|Travel|Sports,medium
+u_00177,Female,71,Venezuela,Technology|Cooking,low
+u_00178,Female,82,Italy,Sports|News|Technology|Entertainment,medium
+u_00179,Female,59,Madagascar,Travel|Comedy|Education,low
+u_00180,Male,68,Mexico,Cooking|Comedy|Travel,high
+u_00181,Male,18,Albania,Cooking|Education|Comedy|Travel,high
+u_00182,Female,79,Haiti,News|Comedy,low
+u_00183,Male,31,Myanmar,Dance|Music|News,high
+u_00184,Male,54,Papua New Guinea,Sports|Technology,low
+u_00185,Male,15,Zimbabwe,Lifestyle|News|Technology,low
+u_00186,Male,35,Macedonia,Technology|Lifestyle|Cooking|Dance,medium
+u_00187,Male,45,Niue,Lifestyle|Entertainment,medium
+u_00188,Other,21,Egypt,Dance|Music|Technology|News,high
+u_00189,Male,51,Ecuador,Travel|Music|Entertainment|Technology,low
+u_00190,Male,36,Israel,Travel|Education|Sports,low
+u_00191,Female,35,Slovakia,Cooking|Lifestyle,medium
+u_00192,Female,68,Panama,Technology|Entertainment|Music|Cooking,low
+u_00193,Male,66,Norway,Music|Comedy|Sports|Technology,medium
+u_00194,Female,66,Turks & Caicos Islands,Education|Music,high
+u_00195,Female,61,Vietnam,Lifestyle|News|Music,low
+u_00196,Male,23,Saudi Arabia,Entertainment|Education|Music,low
+u_00197,Male,59,Côte d’Ivoire,News|Travel,high
+u_00198,Male,90,Tunisia,Entertainment|Sports,low
+u_00199,Male,20,Antigua & Barbuda,Entertainment|Comedy,medium
+u_00200,Male,43,Guinea,Cooking|Comedy|Technology|Travel,medium
+u_00201,Female,60,Guam,Cooking|Travel|Music,medium
+u_00202,Female,16,Norfolk Island,News|Entertainment,low
+u_00203,Female,48,India,Travel|Comedy|Music,medium
+u_00204,Female,21,Vatican City,Music|Education|Technology|Cooking,high
+u_00205,Female,54,Seychelles,Cooking|Music,low
+u_00206,Female,68,China,Technology|Comedy|Travel|Lifestyle,low
+u_00207,Male,53,Uruguay,Sports|Music|Dance|Lifestyle,low
+u_00208,Male,50,Laos,Lifestyle|Travel,low
+u_00209,Male,70,Northern Mariana Islands,Lifestyle|Entertainment|Travel,low
+u_00210,Female,33,Poland,Sports|Comedy|Dance,low
+u_00211,Female,61,Spain,Cooking|Education,low
+u_00212,Female,57,Burundi,Technology|Sports|News|Comedy,low
+u_00213,Male,67,Italy,Sports|Music,low
+u_00214,Male,33,Uganda,Entertainment|Cooking|Technology|Sports,medium
+u_00215,Female,75,Afghanistan,Technology|Lifestyle,low
+u_00216,Male,27,Antarctica,News|Travel|Lifestyle,low
+u_00217,Female,66,Russia,Lifestyle|News|Music,medium
+u_00218,Female,18,Netherlands,Technology|Lifestyle|Comedy|Travel,medium
+u_00219,Male,39,Cyprus,Comedy|Entertainment|Education|Lifestyle,low
+u_00220,Male,13,St. Helena,Education|Travel|News,low
+u_00221,Female,34,Mauritius,Music|Sports,high
+u_00222,Male,56,St. Pierre & Miquelon,Comedy|Sports,low
+u_00223,Male,53,Eritrea,News|Comedy|Entertainment|Technology,low
+u_00224,Female,53,El Salvador,Comedy|Cooking|Travel,low
+u_00225,Male,80,Kyrgyzstan,News|Cooking|Sports|Comedy,low
+u_00226,Male,55,Montenegro,Music|Travel|Lifestyle,medium
+u_00227,Female,62,Moldova,Cooking|Education|Music,low
+u_00228,Male,87,Côte d’Ivoire,Travel|Technology|News|Cooking,medium
+u_00229,Female,76,Colombia,Lifestyle|Dance|Comedy,medium
+u_00230,Male,81,Iceland,News|Education,low
+u_00231,Female,20,Comoros,Dance|Lifestyle|News|Sports,high
+u_00232,Female,64,Côte d’Ivoire,News|Sports|Dance|Cooking,medium
+u_00233,Male,76,Armenia,Comedy|Education|Technology|Entertainment,low
+u_00234,Male,33,Norway,Entertainment|Comedy|Music|Lifestyle,high
+u_00235,Male,48,Northern Mariana Islands,Lifestyle|Travel|Technology|Music,low
+u_00236,Male,47,Ceuta & Melilla,News|Cooking|Comedy,medium
+u_00237,Female,12,Australia,Cooking|Technology,medium
+u_00238,Female,29,Eritrea,News|Entertainment|Travel|Education,medium
+u_00239,Female,25,Northern Mariana Islands,News|Cooking,medium
+u_00240,Female,61,Malta,News|Entertainment|Dance,medium
+u_00241,Female,71,New Zealand,Sports|Technology,medium
+u_00242,Female,44,Croatia,Comedy|Music|News,medium
+u_00243,Male,87,Timor-Leste,Music|Entertainment,low
+u_00244,Female,29,Antarctica,Education|News|Travel|Entertainment,medium
+u_00245,Female,53,St. Lucia,Entertainment|News|Lifestyle|Cooking,medium
+u_00246,Male,84,French Guiana,News|Music,low
+u_00247,Male,34,Yemen,Travel|Music,medium
+u_00248,Male,68,Trinidad & Tobago,Sports|News|Education,low
+u_00249,Female,33,United States,Sports|Lifestyle|Dance,high
+u_00250,Female,90,Brunei,Music|Education,medium
+u_00251,Male,89,Bosnia & Herzegovina,Music|Entertainment|Dance|Sports,low
+u_00252,Male,37,Zimbabwe,Technology|News|Comedy|Dance,low
+u_00253,Female,71,Cayman Islands,Entertainment|Cooking,medium
+u_00254,Male,75,Côte d’Ivoire,Lifestyle|Education|Comedy|Travel,low
+u_00255,Male,53,Chile,Lifestyle|Technology,low
+u_00256,Female,39,Ascension Island,Music|Entertainment|Cooking,medium
+u_00257,Male,14,Ireland,Music|Technology,low
+u_00258,Female,75,Montserrat,Education|News|Lifestyle|Travel,low
+u_00259,Male,17,Liechtenstein,Dance|Music|Education|News,low
+u_00260,Female,52,Antigua & Barbuda,Cooking|Music|News,low
+u_00261,Male,50,Tanzania,Cooking|Comedy,low
+u_00262,Female,18,Vanuatu,Entertainment|Lifestyle|Music,high
+u_00263,Female,14,Jersey,Cooking|Dance|Technology|News,medium
+u_00264,Male,21,Switzerland,Travel|News|Education,medium
+u_00265,Female,61,Gambia,Dance|News|Lifestyle|Technology,medium
+u_00266,Male,29,Tuvalu,News|Cooking|Music|Comedy,low
+u_00267,Male,67,Cayman Islands,Technology|Music|Cooking|Education,high
+u_00268,Male,76,Côte d’Ivoire,Cooking|Education,medium
+u_00269,Female,26,Comoros,Entertainment|Travel,medium
+u_00270,Male,51,Norfolk Island,Travel|Sports|Education|Cooking,low
+u_00271,Male,71,Guinea-Bissau,News|Entertainment|Dance,low
+u_00272,Male,45,São Tomé & Príncipe,Music|Dance,low
+u_00273,Male,41,Palestinian Territories,Travel|Cooking|Comedy|Dance,low
+u_00274,Female,63,Antigua & Barbuda,Education|Travel|Entertainment|Lifestyle,low
+u_00275,Male,32,Haiti,Travel|Sports|News|Technology,medium
+u_00276,Other,26,Canary Islands,News|Lifestyle|Entertainment|Cooking,low
+u_00277,Female,58,Tanzania,Lifestyle|News|Comedy,high
+u_00278,Male,84,Christmas Island,Music|Education|Entertainment,medium
+u_00279,Male,35,Uruguay,Comedy|News|Travel,low
+u_00280,Female,15,Equatorial Guinea,Sports|Education,medium
+u_00281,Female,25,Papua New Guinea,Education|News,medium
+u_00282,Female,53,Ukraine,Music|Dance|Lifestyle|Sports,medium
+u_00283,Male,47,Togo,Comedy|News|Lifestyle,low
+u_00284,Male,15,Zimbabwe,Technology|Cooking,low
+u_00285,Male,40,Malawi,Travel|Dance|News|Lifestyle,low
+u_00286,Female,56,São Tomé & Príncipe,Lifestyle|News,low
+u_00287,Male,41,Malaysia,Lifestyle|Dance,low
+u_00288,Other,43,Senegal,Music|Education|Lifestyle|Cooking,medium
+u_00289,Female,27,British Indian Ocean Territory,Travel|Entertainment|Cooking,high
+u_00290,Female,51,Estonia,Technology|Comedy|Entertainment,high
+u_00291,Male,22,Croatia,Entertainment|Sports|News,medium
+u_00292,Male,49,Nepal,Comedy|Sports|Lifestyle,low
+u_00293,Female,67,Bulgaria,Travel|Music|Sports|Comedy,low
+u_00294,Male,17,Ecuador,Dance|Education|Music,low
+u_00295,Female,57,Trinidad & Tobago,Music|News,low
+u_00296,Male,90,Palau,Lifestyle|Dance|Entertainment,high
+u_00297,Female,17,Malta,Cooking|Education|Technology|Travel,high
+u_00298,Male,72,French Southern Territories,Entertainment|Travel,medium
+u_00299,Female,48,Portugal,Dance|Comedy|Sports|Music,high
+u_00300,Male,49,Norway,Dance|Education|Entertainment,low
+u_00301,Male,27,Barbados,Education|Dance|Lifestyle,low
+u_00302,Female,23,Japan,Entertainment|News|Dance|Lifestyle,low
+u_00303,Male,84,Rwanda,Education|Travel|Technology,low
+u_00304,Male,49,Cambodia,Lifestyle|Travel|Sports,low
+u_00305,Female,31,Saudi Arabia,Education|Entertainment|Travel|News,medium
+u_00306,Female,61,United States,Dance|News|Music|Travel,low
+u_00307,Female,88,Martinique,Entertainment|Cooking,low
+u_00308,Male,56,Bulgaria,Entertainment|Comedy|Sports,low
+u_00309,Female,76,United Kingdom,News|Entertainment|Education,low
+u_00310,Female,48,Bulgaria,Music|News|Comedy,medium
+u_00311,Other,26,Faroe Islands,News|Lifestyle|Sports,high
+u_00312,Female,43,Tonga,Travel|Dance|Cooking|Education,medium
+u_00313,Female,40,Estonia,News|Cooking,low
+u_00314,Male,81,Trinidad & Tobago,Cooking|Music|News,low
+u_00315,Male,60,Liberia,Technology|Cooking|Entertainment,medium
+u_00316,Male,17,Congo - Kinshasa,Travel|Comedy|Sports|Lifestyle,low
+u_00317,Male,39,Samoa,Comedy|Lifestyle|Sports,medium
+u_00318,Male,32,Palestinian Territories,Comedy|Dance|News|Sports,low
+u_00319,Male,24,Tuvalu,Dance|Entertainment|Travel,low
+u_00320,Female,19,Faroe Islands,Technology|Sports,medium
+u_00321,Female,32,Monaco,Music|Travel,low
+u_00322,Female,56,Madagascar,Lifestyle|Sports|Cooking,high
+u_00323,Female,63,Seychelles,News|Travel|Music|Education,high
+u_00324,Male,57,Guam,Cooking|Music,low
+u_00325,Male,30,Jamaica,Comedy|Education|Lifestyle,medium
+u_00326,Female,46,Senegal,News|Music|Sports|Entertainment,medium
+u_00327,Male,33,St. Martin,Technology|Music|Travel,low
+u_00328,Male,16,Canada,Music|Technology|Comedy,low
+u_00329,Male,90,Montserrat,Dance|Cooking|Sports,medium
+u_00330,Other,66,Benin,Lifestyle|Sports,low
+u_00331,Male,32,Fiji,Music|Entertainment|Travel,low
+u_00332,Female,31,Syria,Music|Education|Entertainment,high
+u_00333,Female,69,Cook Islands,Travel|Cooking|Sports|Education,medium
+u_00334,Female,22,Slovakia,Dance|Lifestyle|News,medium
+u_00335,Male,41,New Zealand,Dance|Technology,medium
+u_00336,Female,19,Malta,News|Sports|Music,low
+u_00337,Female,19,Fiji,Dance|Comedy|Music,high
+u_00338,Female,44,South Korea,Entertainment|Education|Travel|Lifestyle,low
+u_00339,Female,65,Congo - Kinshasa,Music|News,medium
+u_00340,Male,89,Cambodia,Lifestyle|Cooking|Dance|Sports,medium
+u_00341,Male,60,Paraguay,Technology|Comedy,high
+u_00342,Other,64,Ecuador,Lifestyle|Entertainment|Comedy,low
+u_00343,Female,71,St. Helena,Entertainment|Music|Travel|Dance,medium
+u_00344,Female,24,Bangladesh,Dance|Sports,low
+u_00345,Female,55,Nauru,Sports|Travel|News,medium
+u_00346,Male,33,Gabon,Sports|Education|News|Music,high
+u_00347,Male,80,Bermuda,Dance|Cooking,low
+u_00348,Male,75,Greece,Travel|Entertainment|Sports|Education,low
+u_00349,Female,52,U.S. Outlying Islands,Education|Music|News,high
+u_00350,Male,83,French Polynesia,Comedy|Technology|Cooking|News,medium
+u_00351,Male,49,Bhutan,News|Comedy|Lifestyle,low
+u_00352,Male,56,Liechtenstein,Entertainment|Comedy,high
+u_00353,Female,51,Burkina Faso,Travel|Entertainment|Sports|Dance,low
+u_00354,Male,27,St. Vincent & Grenadines,Comedy|Travel,high
+u_00355,Male,63,Moldova,Education|Dance|Technology|Travel,low
+u_00356,Female,71,Eritrea,Technology|Lifestyle|News|Dance,medium
+u_00357,Female,72,Belgium,Sports|Education|Travel|Music,low
+u_00358,Female,74,Eritrea,Technology|Entertainment,low
+u_00359,Male,45,Honduras,Sports|Comedy,medium
+u_00360,Female,69,Guadeloupe,Dance|Comedy,high
+u_00361,Male,76,Slovakia,Dance|Technology|News,high
+u_00362,Female,34,Sierra Leone,Lifestyle|Travel|Entertainment,high
+u_00363,Male,74,St. Martin,Dance|Comedy,low
+u_00364,Female,37,Andorra,Entertainment|Sports|Dance,medium
+u_00365,Male,87,French Guiana,Education|Entertainment|Cooking|Sports,low
+u_00366,Male,49,Vanuatu,Technology|Cooking,high
+u_00367,Female,70,Yemen,Technology|Entertainment,medium
+u_00368,Male,59,Caribbean Netherlands,Lifestyle|Education,medium
+u_00369,Female,38,Christmas Island,Sports|Music,low
+u_00370,Female,54,Niger,Lifestyle|News,high
+u_00371,Female,45,St. Kitts & Nevis,Sports|Lifestyle|Music|Technology,medium
+u_00372,Male,45,Guadeloupe,Comedy|Dance|Music|Entertainment,low
+u_00373,Male,89,Rwanda,Music|Sports|News|Technology,high
+u_00374,Female,37,Uruguay,Dance|Education|Entertainment|Technology,low
+u_00375,Male,60,St. Barthélemy,Comedy|Cooking|Lifestyle|Technology,low
+u_00376,Male,17,Pitcairn Islands,Music|Dance|Comedy|Technology,low
+u_00377,Female,16,Costa Rica,Dance|News|Travel|Lifestyle,high
+u_00378,Male,69,Yemen,Technology|Lifestyle|Comedy,low
+u_00379,Female,63,Bangladesh,Technology|Education|Music,low
+u_00380,Female,72,Bermuda,Dance|Travel|Cooking|Technology,low
+u_00381,Female,40,Mali,Entertainment|Music|News|Education,low
+u_00382,Female,31,Burundi,Technology|Entertainment,low
+u_00383,Female,26,Dominica,Dance|Sports,low
+u_00384,Female,51,Cambodia,Travel|Technology,low
+u_00385,Female,31,Cayman Islands,Entertainment|Sports|Comedy|Education,medium
+u_00386,Other,66,Taiwan,Music|Travel|Entertainment|Cooking,medium
+u_00387,Female,48,Bahrain,Education|Lifestyle,low
+u_00388,Female,38,Slovenia,Travel|Music,medium
+u_00389,Male,41,Falkland Islands,Sports|Lifestyle|Travel|Comedy,low
+u_00390,Female,45,Denmark,Entertainment|Dance|Education|Technology,low
+u_00391,Male,18,Lebanon,Entertainment|Cooking,medium
+u_00392,Female,62,Latvia,Travel|Comedy,medium
+u_00393,Male,72,Diego Garcia,Sports|Cooking|Music,medium
+u_00394,Male,21,Poland,Sports|Comedy|Music|Entertainment,low
+u_00395,Female,81,Anguilla,Technology|Entertainment,medium
+u_00396,Male,73,Venezuela,Sports|Music,high
+u_00397,Male,30,Seychelles,Sports|Lifestyle|News,low
+u_00398,Male,65,Kyrgyzstan,Lifestyle|Technology,low
+u_00399,Male,16,Palau,Dance|News|Education|Comedy,medium
+u_00400,Female,55,Svalbard & Jan Mayen,Entertainment|Education|News|Cooking,low
+u_00401,Male,23,Mauritania,Music|Lifestyle|Dance,high
+u_00402,Male,15,St. Martin,Technology|Education,high
+u_00403,Female,73,Brazil,Cooking|Travel|Entertainment|Dance,medium
+u_00404,Female,52,Cameroon,Technology|Travel|News,low
+u_00405,Other,74,Senegal,Travel|Music|Entertainment|Cooking,medium
+u_00406,Female,51,Bhutan,Comedy|Sports|News|Dance,low
+u_00407,Male,38,French Southern Territories,Dance|Travel|Entertainment,medium
+u_00408,Female,90,Poland,Dance|Lifestyle,medium
+u_00409,Female,72,Guinea,Cooking|Education,low
+u_00410,Female,66,Åland Islands,News|Dance,low
+u_00411,Female,26,American Samoa,Lifestyle|Entertainment|News|Education,low
+u_00412,Male,83,Botswana,Cooking|Music,medium
+u_00413,Male,38,Madagascar,Lifestyle|Dance|Education|Sports,low
+u_00414,Male,86,Switzerland,Education|Lifestyle,low
+u_00415,Female,18,Netherlands,Technology|Music|Dance,low
+u_00416,Male,45,Grenada,Sports|Education|News,high
+u_00417,Female,45,Brazil,Education|Travel|News,low
+u_00418,Female,84,Marshall Islands,Music|Dance|Entertainment,low
+u_00419,Female,75,Jordan,News|Dance|Lifestyle|Technology,high
+u_00420,Female,34,Cyprus,Technology|Music|Travel,low
+u_00421,Female,35,Georgia,Entertainment|Music,low
+u_00422,Female,29,Fiji,Entertainment|Music|Technology|Cooking,medium
+u_00423,Female,70,Denmark,Sports|Cooking|Comedy,low
+u_00424,Male,76,Western Sahara,Comedy|Music|Lifestyle|Education,low
+u_00425,Female,21,Cook Islands,Dance|Lifestyle|Sports,low
+u_00426,Female,86,Maldives,Sports|Dance,medium
+u_00427,Male,14,Albania,Travel|Comedy|Education,low
+u_00428,Male,85,British Virgin Islands,Comedy|Entertainment|Lifestyle|Travel,high
+u_00429,Female,70,St. Barthélemy,Sports|Music|News|Cooking,high
+u_00430,Female,12,Nigeria,Education|Entertainment,high
+u_00431,Male,50,Israel,Travel|Comedy|Cooking|Entertainment,low
+u_00432,Female,49,Dominica,Cooking|Travel|Dance|Lifestyle,low
+u_00433,Male,37,Aruba,Sports|Music|News|Cooking,low
+u_00434,Male,75,Guam,Entertainment|News|Comedy|Sports,low
+u_00435,Female,41,Martinique,Lifestyle|Technology,low
+u_00436,Female,88,Brazil,Travel|Music|Sports,high
+u_00437,Female,45,St. Vincent & Grenadines,Entertainment|Travel,low
+u_00438,Male,37,Grenada,Comedy|Technology|Music|Travel,high
+u_00439,Female,84,Iran,Sports|News|Lifestyle|Travel,low
+u_00440,Male,73,Mayotte,Technology|Travel|Sports|Lifestyle,low
+u_00441,Male,35,Israel,News|Lifestyle|Cooking|Entertainment,low
+u_00442,Female,54,Turks & Caicos Islands,Education|Entertainment,low
+u_00443,Female,74,Kosovo,Dance|Education,low
+u_00444,Male,80,Algeria,Dance|Technology|News|Cooking,medium
+u_00445,Female,43,Central African Republic,Cooking|Entertainment|News|Education,high
+u_00446,Female,46,Swaziland,Comedy|Entertainment|Education|News,medium
+u_00447,Male,39,Denmark,Education|Cooking,medium
+u_00448,Other,30,Sri Lanka,Lifestyle|Cooking|Music|Entertainment,medium
+u_00449,Male,20,British Virgin Islands,Sports|Cooking|Comedy,low
+u_00450,Male,77,Turkey,News|Cooking|Travel|Entertainment,low
+u_00451,Female,16,Kenya,Dance|Music,low
+u_00452,Female,35,Cape Verde,Travel|Sports,low
+u_00453,Male,56,U.S. Virgin Islands,Entertainment|Lifestyle|News|Travel,low
+u_00454,Male,77,Eritrea,Cooking|Comedy|Lifestyle,low
+u_00455,Female,18,Rwanda,Education|Sports|Comedy|Entertainment,low
+u_00456,Male,77,St. Pierre & Miquelon,Entertainment|Cooking|Sports,medium
+u_00457,Female,72,Norfolk Island,Cooking|Music,high
+u_00458,Female,82,Chile,News|Dance,medium
+u_00459,Female,63,Zimbabwe,Music|Entertainment,medium
+u_00460,Female,45,Antarctica,Entertainment|Sports,low
+u_00461,Female,77,Niue,Technology|Dance|Sports|Travel,medium
+u_00462,Female,29,Japan,Travel|Entertainment,low
+u_00463,Male,60,Tuvalu,Music|Comedy|Sports,low
+u_00464,Female,23,Slovakia,Technology|Entertainment,low
+u_00465,Female,46,French Polynesia,Music|Lifestyle|Sports,medium
+u_00466,Male,13,Tanzania,Comedy|Sports,low
+u_00467,Female,50,Croatia,Lifestyle|Sports|Technology|Education,low
+u_00468,Female,15,Liechtenstein,Comedy|Technology|Education|Music,high
+u_00469,Female,83,Brunei,Education|Travel,low
+u_00470,Male,90,Cyprus,Comedy|Music,low
+u_00471,Female,29,Zambia,Travel|Entertainment,medium
+u_00472,Male,15,Nigeria,Entertainment|News,medium
+u_00473,Male,14,Marshall Islands,Dance|Travel|Education|Entertainment,low
+u_00474,Male,71,Sierra Leone,News|Travel|Education,low
+u_00475,Male,78,Gambia,Travel|Technology|Sports|Entertainment,high
+u_00476,Female,69,Kiribati,Comedy|Entertainment,medium
+u_00477,Female,51,Ireland,News|Music|Technology|Dance,low
+u_00478,Female,47,Grenada,Sports|Technology,low
+u_00479,Female,14,Serbia,Dance|Technology,medium
+u_00480,Female,78,Wallis & Futuna,Travel|Technology,low
+u_00481,Male,12,Thailand,Comedy|Dance,low
+u_00482,Male,65,Qatar,Travel|Cooking|Education|Sports,low
+u_00483,Female,54,Slovenia,Entertainment|Dance,medium
+u_00484,Female,19,Guinea,Music|News|Travel,low
+u_00485,Female,68,Greenland,News|Cooking,low
+u_00486,Male,15,Belize,Travel|Lifestyle|Music,high
+u_00487,Male,68,Azerbaijan,Entertainment|Comedy|Technology|Cooking,low
+u_00488,Female,75,Vietnam,Cooking|Entertainment|Lifestyle,medium
+u_00489,Female,79,France,Travel|Music|Entertainment,medium
+u_00490,Male,50,Burkina Faso,News|Lifestyle|Music,low
+u_00491,Female,22,Guinea-Bissau,Comedy|Dance,medium
+u_00492,Female,21,Antarctica,Cooking|Music|Comedy|Travel,medium
+u_00493,Female,52,Turks & Caicos Islands,Education|Music|Comedy,medium
+u_00494,Female,42,Honduras,Education|Sports|Travel,medium
+u_00495,Female,89,Greenland,Cooking|Music,high
+u_00496,Female,27,Timor-Leste,Technology|Sports|Lifestyle|Cooking,low
+u_00497,Female,25,Nigeria,Music|News|Education|Sports,high
+u_00498,Female,40,Sri Lanka,Cooking|Comedy|Lifestyle|Sports,low
+u_00499,Male,24,Micronesia,Cooking|Technology|Sports|Dance,low
