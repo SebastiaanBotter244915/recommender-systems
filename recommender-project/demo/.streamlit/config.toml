@@ -1,0 +1,13 @@
+# Dark theme for the ClickClock demo. Streamlit reads this file when you start the app from the demo/ folder.
+[theme]
+base = "dark"
+primaryColor = "#FFB547"
+backgroundColor = "#0E0E12"
+secondaryBackgroundColor = "#17171D"
+textColor = "#F2F2F5"
+
+[client]
+toolbarMode = "minimal"    # hide the developer menu and Deploy button during the presentation
+
+[browser]
+gatherUsageStats = false
